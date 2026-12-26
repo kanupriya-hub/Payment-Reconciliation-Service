@@ -1,0 +1,11 @@
+services:
+  kafka:
+    image: apache/kafka:4.1.0
+    ports: ["9092:9092"]
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: recon
+      POSTGRES_USER: recon
+      POSTGRES_PASSWORD: recon
+    ports: ["5432:5432"]

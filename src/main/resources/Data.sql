@@ -1,0 +1,2 @@
+INSERT INTO ledger_entry VALUES ('T1', 500.00, 'INR'), ('T2', 900.00, 'INR')
+    ON CONFLICT DO NOTHING;

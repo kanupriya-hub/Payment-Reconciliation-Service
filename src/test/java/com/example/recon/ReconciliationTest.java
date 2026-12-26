@@ -12,7 +12,7 @@ import org.springframework.context.annotation.Import;
 import org.springframework.kafka.core.KafkaTemplate;
 import tools.jackson.databind.json.JsonMapper;
 
-@SpringBootTest
+@SpringBootTest(properties = "spring.sql.init.mode=always")
 @Import(TestcontainersConfiguration.class)
 class ReconciliationTest {
 

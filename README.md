@@ -42,6 +42,7 @@ Architecture
     Tests
     ./mvnw test
     Integration tests start real Kafka and PostgreSQL containers with Testcontainers, so Docker must be running. They cover the MATCHED, MISMATCHED and MISSING outcomes end to end.
+    
     Limitations and next steps
     • Duplicate detection is covered by manual testing, not yet by an automated test.
     • The ledger is simulated with seed data.

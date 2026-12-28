@@ -48,4 +48,12 @@ class ReconciliationTest {
         send("TE3", "T99", 300);
         assertThat(waitFor("TE3")).isEqualTo(Status.MISSING);
     }
+    @Test
+    void duplicate() {
+        send("TE4", "T100", 100);
+        assertThat(waitFor("TE4")).isEqualTo(Status.MISSING);
+
+        send("TE5", "T100", 100);
+        assertThat(waitFor("TE5")).isEqualTo(Status.DUPLICATE);
+    }
 }

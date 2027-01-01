@@ -84,6 +84,8 @@ To see each outcome:
 - `E2` for `T1` again gives DUPLICATE.
 - `E3` for `T2` with 100 gives MISMATCHED.
 - `E4` for `T99` gives MISSING.
+<img width="1297" height="590" alt="image" src="https://github.com/user-attachments/assets/6af703e4-9327-4d81-a78f-b26e656fc863" />
+
 
 ## Tests
 

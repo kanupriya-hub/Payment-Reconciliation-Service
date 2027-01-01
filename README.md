@@ -2,7 +2,9 @@
 
 An event-driven service that reconciles incoming payment events against a bank ledger. Payments are published to Kafka, consumed by a Spring Boot service, matched against a PostgreSQL ledger, and exposed through a REST API.
 
-Built with Java 21, Spring Boot, Apache Kafka, PostgreSQL, Docker and Testcontainers.
+Built with Java 21, Spring Boot, Apache Kafka, PostgreSQL, React, Docker and Testcontainers.
+
+![Reconciliation dashboard](https://github.com/user-attachments/assets/6af703e4-9327-4d81-a78f-b26e656fc863)
 
 ## What it does
 
@@ -32,7 +34,7 @@ Every payment event is compared with the ledger and gets one of four results:
 
 ## Tech stack
 
-Java 21, Spring Boot, Spring Kafka, Spring Data JPA, PostgreSQL, Apache Kafka, Docker Compose, JUnit 5, Testcontainers, GitHub Actions.
+Java 21, Spring Boot, Spring Kafka, Spring Data JPA, PostgreSQL, Apache Kafka, Docker Compose, JUnit 5, Testcontainers, GitHub Actions, React, Vite.
 
 ## Run it locally
 
@@ -84,8 +86,18 @@ To see each outcome:
 - `E2` for `T1` again gives DUPLICATE.
 - `E3` for `T2` with 100 gives MISMATCHED.
 - `E4` for `T99` gives MISSING.
-<img width="1297" height="590" alt="image" src="https://github.com/user-attachments/assets/6af703e4-9327-4d81-a78f-b26e656fc863" />
 
+## Dashboard
+
+A React dashboard sends payments and shows results by status, refreshing every 2 seconds. With Spring Boot running:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
 
 ## Tests
 
